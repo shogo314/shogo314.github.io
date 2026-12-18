@@ -30,6 +30,7 @@ export const collections = {
 			items: z.array(
 				z.object({
 					site: z.string(),
+					siteUrl: z.url(),
 					user: z.string(),
 					url: z.url().optional(),
 				}),

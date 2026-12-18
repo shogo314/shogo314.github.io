@@ -23,7 +23,7 @@ if (!group) throw new Error(`accounts.yaml にカテゴリ「${category}」が�
 		{
 			group.data.items.map((a) => (
 				<tr>
-					<td>{a.site}</td>
+					<td><a href={a.siteUrl}>{a.site}</a></td>
 					<td>{a.url ? <a href={a.url}>{a.user}</a> : a.user}</td>
 				</tr>
 			))

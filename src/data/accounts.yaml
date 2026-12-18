@@ -1,152 +1,199 @@
-# アカウント一覧。url がないものはリンクなしで表示する
+# アカウント一覧。siteUrl はサイトのトップページ、url はアカウントページ（省略可）
 
 - category: SNS など
   items:
     - site: X
+      siteUrl: https://x.com/
       user: shogo3142
       url: https://x.com/shogo3142
     - site: GitHub
+      siteUrl: https://github.com/
       user: shogo314
       url: https://github.com/shogo314
     - site: はてなブログ
+      siteUrl: https://hatenablog.com/
       user: shogo314
       url: https://shogo314.hatenablog.com/
     - site: Qiita
+      siteUrl: https://qiita.com/
       user: shogo314
       url: https://qiita.com/shogo314
     - site: YouTube
+      siteUrl: https://www.youtube.com/
       user: shogo3142
       url: https://www.youtube.com/@shogo3142
     - site: misskey.kyoupro.com
+      siteUrl: https://misskey.kyoupro.com/
       user: shogo314
       url: https://misskey.kyoupro.com/@shogo314
     - site: misskey.io
+      siteUrl: https://misskey.io/
       user: shogo314
       url: https://misskey.io/@shogo314
     - site: mstdn.jp
+      siteUrl: https://mstdn.jp/
       user: shogo314
       url: https://mstdn.jp/@shogo314
     - site: Bluesky
+      siteUrl: https://bsky.app/
       user: shogo314.bsky.social
       url: https://bsky.app/profile/shogo314.bsky.social
     - site: connpass
+      siteUrl: https://connpass.com/
       user: shogo3142
       url: https://connpass.com/user/shogo3142/
     - site: Telegram
+      siteUrl: https://telegram.org/
       user: shogo314
       url: https://t.me/shogo314
     - site: Greasy Fork
+      siteUrl: https://greasyfork.org/ja
       user: "1322710-shogo314"
       url: https://greasyfork.org/ja/users/1322710-shogo314
     - site: TellPro
+      siteUrl: https://www.tellpro.net/
       user: shogo314
       url: https://www.tellpro.net/shogo314
     - site: Gomamayo Share
+      siteUrl: https://gomamayo-share.vercel.app/
       user: shogo314
     - site: Twitch
+      siteUrl: https://www.twitch.tv/
       user: shogo3142
       url: https://www.twitch.tv/shogo3142
     - site: Gravatar
+      siteUrl: https://gravatar.com/
       user: shogo314
       url: https://gravatar.com/shogo314
 - category: 競技プログラミング
   items:
     - site: AtCoder
+      siteUrl: https://atcoder.jp/
       user: shogo314
       url: https://atcoder.jp/users/shogo314
     - site: Codeforces
+      siteUrl: https://codeforces.com/
       user: shogo314
       url: https://codeforces.com/profile/shogo314
     - site: CodeChef
+      siteUrl: https://www.codechef.com/
       user: shogo314
       url: https://www.codechef.com/users/shogo314
     - site: LeetCode
+      siteUrl: https://leetcode.com/
       user: shogo314
       url: https://leetcode.com/shogo314/
     - site: yukicoder
+      siteUrl: https://yukicoder.me/
       user: shogo314
       url: https://yukicoder.me/users/18946
     - site: Topcoder
+      siteUrl: https://www.topcoder.com/
       user: shogo314
       url: https://profiles.topcoder.com/shogo314
     - site: KEP.uz
+      siteUrl: https://kep.uz/
       user: shogo314
       url: https://kep.uz/users/user/shogo314
     - site: DMOJ
+      siteUrl: https://dmoj.ca/
       user: shogo314
       url: https://dmoj.ca/user/shogo314
     - site: GeeksforGeeks
+      siteUrl: https://www.geeksforgeeks.org/
       user: shogo314
       url: https://auth.geeksforgeeks.org/user/shogo314/
     # - site: 洛谷
     #   user: shogo314
     #   url: https://www.luogu.com.cn/user/1193048
     - site: AcWing
+      siteUrl: https://www.acwing.com/
       user: shogo314
       url: https://www.acwing.com/user/myspace/index/380439/
     - site: Toph
+      siteUrl: https://toph.co/
       user: shogo314
       url: https://toph.co/u/shogo314
     - site: solved.ac
+      siteUrl: https://solved.ac/
       user: shogo314
       url: https://solved.ac/ja/profile/shogo314
     - site: PythonCode.Club
+      siteUrl: https://pythoncode.club/
       user: shogo314
       url: https://pythoncode.club/user/65aa0ae2ec2e280a43b43daf
     - site: Newton School
+      siteUrl: https://www.newtonschool.co/
       user: shogo314
       url: https://my.newtonschool.co/user/shogo314
     - site: Coding Ninjas
+      siteUrl: https://www.codingninjas.com/studio
       user: shogo314
       url: https://www.codingninjas.com/studio/profile/shogo314
     - site: HackerRank
+      siteUrl: https://www.hackerrank.com/
       user: shogo314
       url: https://www.hackerrank.com/profile/shogo314
     - site: HackerEarth
+      siteUrl: https://www.hackerearth.com/
       user: shogo314
       url: https://www.hackerearth.com/@shogo314
     - site: AIZU ONLINE JUDGE
+      siteUrl: https://onlinejudge.u-aizu.ac.jp/
       user: shogo314
       url: https://onlinejudge.u-aizu.ac.jp/status/users/shogo314
     - site: MojaCoder
+      siteUrl: https://mojacoder.app/
       user: shogo314
       url: https://mojacoder.app/users/shogo314
     - site: MOFE
+      siteUrl: https://mofecoder.com/
       user: shogo314
     - site: Library Checker
+      siteUrl: https://judge.yosupo.jp/
       user: shogo314
       url: https://judge.yosupo.jp/user/shogo314
     - site: CodinGame
+      siteUrl: https://www.codingame.com/
       user: shogo314
       url: https://www.codingame.com/profile/d4bc5554ab769a08a4f47ba630b7f7b79565785
     - site: VNOJ
+      siteUrl: https://oj.vnoi.info/
       user: shogo314
       url: https://oj.vnoi.info/user/shogo314
     - site: TLX
+      siteUrl: https://tlx.toki.id/
       user: shogo314
       url: https://tlx.toki.id/profiles/shogo314
     - site: CodeDrills
+      siteUrl: https://codedrills.io/
       user: shogo314
       url: https://codedrills.io/profiles/shogo314
     - site: Eolymp
+      siteUrl: https://basecamp.eolymp.com/
       user: shogo314
       url: https://basecamp.eolymp.com/ja/users/shogo314
     - site: 牛客
+      siteUrl: https://ac.nowcoder.com/acm/home
       user: shogo314
       url: https://ac.nowcoder.com/acm/contest/profile/635190268
     - site: algoleague
+      siteUrl: https://algoleague.com/
       user: shogo314
       url: https://algoleague.com/profile/shogo314/
     - site: CodeAny
+      siteUrl: https://codeany.org/
       user: shogo314
       url: https://codeany.org/en/users/shogo314
     # - site: Kattis
     #   user: shogo314
     #   url: https://open.kattis.com/users/shogo314
     - site: Hamako Online Judge
+      siteUrl: https://hoj.hamako-ths.ed.jp/onlinejudge/
       user: shogo314
       url: https://hoj.hamako-ths.ed.jp/onlinejudge/users/id/1321
     - site: MarisaOJ
+      siteUrl: https://marisaoj.com/
       user: shogo314
       url: https://marisaoj.com/user/shogo314/submissions
     # - site: TechFUL
@@ -154,65 +201,89 @@
     # - site: TOPSIC SQL CONTEST
     #   user: shogo314
     - site: CSES
+      siteUrl: https://cses.fi/
       user: shogo314
       url: https://cses.fi/user/217582/
     - site: beecrowd
+      siteUrl: https://judge.beecrowd.com/en
       user: shogo314
       url: https://judge.beecrowd.com/en/profile/1059516
     - site: Algotester
+      siteUrl: https://algotester.com/
       user: shogo314
       url: https://algotester.com/en/Account/Display/722090
     - site: Kilonova
+      siteUrl: https://kilonova.ro/
       user: shogo314
       url: https://kilonova.ro/profile/shogo314
     - site: Repovive
+      siteUrl: https://repovive.com/
       user: shogo314
       url: https://repovive.com/users/692e6ed1e5af652a1e806441
     - site: DOJ
+      siteUrl: https://doj.kr/
       user: shogo314
       url: https://doj.kr/ja/user/cmtog6p8h5h4x12e68q9w1pp7
     - site: SamCoding
+      siteUrl: https://samcoding.uz/
       user: shogo314
       url: https://samcoding.uz/profile/shogo314
     - site: ShareOJ
+      siteUrl: https://www.share-oj.net/
       user: shogo314
       url: https://www.share-oj.net/users/shogo314
     - site: exercism
+      siteUrl: https://exercism.org/
       user: shogo314
       url: https://exercism.org/profiles/shogo314
     - site: kaggle
+      siteUrl: https://www.kaggle.com/
       user: shogo314
       url: https://www.kaggle.com/shogo314
     - site: Qookbook
+      siteUrl: https://qookbook.net/
       user: shogo314
     - site: QCoder
+      siteUrl: https://www.qcoder.jp/
       user: shogo314
       url: https://www.qcoder.jp/users/shogo314
     - site: CLIST
+      siteUrl: https://clist.by/
       user: shogo314
       url: https://clist.by/coder/shogo314/
 - category: その他
   items:
     - site: Project Euler
+      siteUrl: https://projecteuler.net/
       user: shogo314
       url: https://projecteuler.net/progress=shogo314
     - site: OnlineMathContest
+      siteUrl: https://onlinemathcontest.com/
       user: shogo314
       url: https://onlinemathcontest.com/users/shogo314
     - site: Shitforces
+      siteUrl: https://shitforces.herokuapp.com/
       user: shogo314
       url: https://shitforces.herokuapp.com/account/shogo314
     - site: Online X Contest
+      siteUrl: https://www.iswao-onlinexcontest.com/
       user: shogo314
       url: https://www.iswao-onlinexcontest.com/user/index.php?id=311
     - site: Herbert Online Judge
+      siteUrl: http://herbert.tealang.info/
       user: shogo314
       url: http://herbert.tealang.info/user.php?id=shogo314
     - site: Markov Algorithm Online
+      siteUrl: https://mao.snuke.org/
       user: shogo314
       url: https://mao.snuke.org/users/shogo314
+    - site: CRAM
+      siteUrl: https://cram.to-omer.com/
+      user: shogo314
     - site: CpawCTF
+      siteUrl: https://ctf.cpaw.site/
       user: shogo314
     - site: Spaghetti Network
+      siteUrl: https://spa-net.com/
       user: shogo314
       url: https://spa-net.com/users/d4s4tbj6ya7t
