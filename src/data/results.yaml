@@ -70,18 +70,18 @@
 
 - date: 2024-08-25
   contest: CPUC Summer Contest
-  url: https://kep.uz/competitions/contests/contest/401
+  url: https://kep.uz/contests/401
   rank: 2
   prize: 15USDT
 
 - date: 2024-08-18
-  contest: KEP Math Contest #1
-  url: https://kep.uz/competitions/contests/contest/398
+  contest: "KEP Math Contest #1"
+  url: https://kep.uz/contests/398
   rank: 2
   prize: 15USDT
 
 - date: 2024-08-04
-  contest: Weekend Practice #3
+  contest: "Eolymp Weekend Practice #3"
   url: https://basecamp.eolymp.com/contests/1vakgi35sp4cd24th3vp7aekqg
   rank: 30
   prize: Tシャツ / ステッカー
@@ -94,20 +94,20 @@
   major: true
 
 - date: 2024-05-05
-  contest: Hack it #7
-  url: https://kep.uz/competitions/contests/contest/381
+  contest: "Hack it #7"
+  url: https://kep.uz/contests/381
   rank: 2
   prize: 15USDT
 
 - date: 2024-05-05
-  contest: KEP Contest #5
-  url: https://kep.uz/competitions/contests/contest/376
+  contest: "KEP Contest #5"
+  url: https://kep.uz/contests/376
   rank: 3
   prize: 10USDT
 
 - date: 2024-03-24
-  contest: KEP Contest #4
-  url: https://kep.uz/competitions/contests/contest/371
+  contest: "KEP Contest #4"
+  url: https://kep.uz/contests/371
   rank: 3
   prize: 12USDT
 
