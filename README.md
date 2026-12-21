@@ -1,6 +1,6 @@
 # shogo314.github.io
 
-https://shogo314.github.io の ソースです。[Astro](https://astro.build) + [Starlight](https://starlight.astro.build) で作っています。
+https://shogo314.com の ソースです。[Astro](https://astro.build) + [Starlight](https://starlight.astro.build) で作っています。
 
 ## 更新のしかた
 

@@ -4,7 +4,7 @@ import starlight from '@astrojs/starlight';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://shogo314.github.io',
+	site: 'https://shogo314.com',
 	integrations: [
 		starlight({
 			title: 'shogo314',
@@ -22,7 +22,7 @@ export default defineConfig({
 				{ label: '作ったもの', slug: 'projects' },
 				{ label: '戦績・受賞', slug: 'results' },
 				{ label: 'アカウント', slug: 'accounts' },
-				{ label: 'ブログ', link: 'https://shogo314.github.io/blog/' },
+				{ label: 'ブログ', link: '/blog/' },
 			],
 		}),
 	],
